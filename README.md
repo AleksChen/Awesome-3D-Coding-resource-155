@@ -11,6 +11,7 @@
 
 ## 📰 News
 
+- **Dec 14, 2026** · Updated the survey manuscript to **v2** ([PDF](paper/3D-Coding-Survey.pdf), 115 pages, 620 cited references), expanding coverage of code-to-video synthesis, procedural authoring platforms, and counterfactual deformable-physics evaluation.
 - **Dec 11, 2026** · Our survey ranked [**#1** on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-11).
 - **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
 
@@ -96,6 +97,7 @@
 | **WorldBench** | [2026-10](https://arxiv.org/abs/2610.10622v1) | arXiv 2026 | Use one detailed voxel-island brief to test an open-ended Three.js world. The judge inspects source, navigates between biomes, and advances the in-world clock. | [Paper](https://arxiv.org/abs/2610.10622) · [Code](https://github.com/KrishBakshi/worldbench) |
 | **ExeWorldBench** | [2026-10](https://arxiv.org/abs/2610.15166v1) | arXiv 2026 | Recreate an observed mechanism, combine several mechanisms, or build a world from a goal. The tasks test whether its parts execute and interact as specified. | [Paper](https://arxiv.org/abs/2610.15166) |
 | **Video2World** | [2026-10](https://arxiv.org/abs/2610.04432v1) | arXiv 2026 | Reconstruct a runnable environment from a robot or human demonstration. Its 222 cases score geometry, motion, and whether the demonstrated task can be carried out. | [Paper](https://arxiv.org/abs/2610.04432) · [Project](https://aetherlabsai.github.io/Video2World) |
+| **Code2Video-Compass** | [2026-10](https://arxiv.org/abs/2610.28416v1) | arXiv 2026 | Translate text, image, or video prompts into executable animation programs across more than 2,100 tasks. Evaluation scores layout fidelity, dynamic animation, API accuracy, and state dependencies. | [Paper](https://arxiv.org/abs/2610.28416) |
 | **WorldAuditBench** | [2026-09](https://arxiv.org/abs/2609.40325v1) | arXiv 2026 | Explore Unreal Engine 5 and Three.js worlds, trigger anomalies, and report them with visual evidence. Its 213 tasks across 13 environments test detection of five anomaly families, including collision failures and spatial or temporal inconsistencies. | [Paper](https://arxiv.org/abs/2609.40325) · [Code](https://github.com/UCSB-NLP-Chang/WorldAuditBench) · [Dataset](https://huggingface.co/datasets/ziyjiang/WorldAuditBench) |
 | **WorldCoder-Bench** | [2026-06](https://arxiv.org/abs/2606.01869v1) | NeurIPS 2026 | Build an interactive Three.js world. StateProbe triggers actions in a browser and checks resulting state transitions. | [Paper](https://arxiv.org/abs/2606.01869) · [Code](https://github.com/shuolucs/WorldCoder-Bench) · [Dataset](https://huggingface.co/datasets/shuolucs/WorldCoder-Bench) |
 | **VoxelCodeBench** | [2026-04](https://arxiv.org/abs/2604.02580v1) | arXiv 2026 | Execute generated voxel-manipulation code in Unreal Engine. Tasks cover symbol interpretation, geometric construction, and artistic composition. | [Paper](https://arxiv.org/abs/2604.02580) · [Code](https://github.com/facebookresearch/voxelcodebench) |
@@ -118,6 +120,7 @@
 
 | Dataset | Release date | Reported scale | What a sample contains | Resources |
 | --- | --- | --- | --- | --- |
+| **WorldRender** | [2026-12](https://arxiv.org/abs/2612.11702v1) | Multi-fidelity proxy–video sequences and an appearance-memory benchmark | Aligned white-box and colored 3D scene proxy streams paired with target RGB videos across revisit intervals for proxy-conditioned world models. | [Paper](https://arxiv.org/abs/2612.11702) |
 | **3DCodeVerse-2M** | [2026-10](https://github.com/gaoypeng/3dcodeverse/blob/2aab24df3cba8e434df0b071a0c0b5f7cc269211/README.md) | 2,028,286 caption–program pairs in the merged text split | One caption paired with code. The same program can have several captions. The corpus spans Blender Python, CadQuery, OpenSCAD, Three.js, GLSL, and URDF. | [Dataset and schema](https://huggingface.co/datasets/3dcodeverse/3dcodeverse-2m) |
 | **BlenderLore** | [2026-09](https://huggingface.co/datasets/FreedomIntelligence/BlenderLore/commit/f25df7aa9de90c25d6b86e38cb00985aff7b2596) | 22,360 tutorial-linked Blender projects targeted for release | Each sample pairs an editable Blender scene with a rendered preview and an illustrated tutorial. The companion pipeline reconstructs the demonstrated workflow in Blender Python. | [Dataset](https://huggingface.co/datasets/FreedomIntelligence/BlenderLore) · [Code](https://github.com/FreedomIntelligence/BlenderLore) · [Project](https://blenderlore.github.io/) |
 | **3DCodeData** | [2026-05](https://github.com/gaoypeng/3dcodebench/blob/00e1e4d9bb0f44eab7ba57139e0858504e536fef/README.md) | 12,720 asset instances from 212 procedural generators | One parameterized Blender asset with scripts, captions, four rendered views, and textured and geometry-only mesh exports. | [Dataset](https://huggingface.co/datasets/YipengGao/3DCode) |
@@ -153,6 +156,7 @@
 
 | Method | Release date | Publication | Input → program | Highlight | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **CADeau** | [2026-12](https://arxiv.org/abs/2612.10754v1) | arXiv 2026 | Text or images → CadQuery Python | Generates executable parametric CadQuery scripts across text and visual design specifications for direct solid inspection and editing. | [Paper](https://arxiv.org/abs/2612.10754) |
 | **ToolCAD** | [2026-04](https://arxiv.org/abs/2604.07960v1) | ACL 2026 | Part description → FreeCAD tool calls | Trains an agent in an interactive FreeCAD environment, using curriculum reinforcement learning on execution feedback to improve multi-step modeling. | [Paper](https://arxiv.org/abs/2604.07960) · [Project](https://gongyifeiisme.github.io/toolcad-project/) |
 | **ReCAD** | [2025-12](https://arxiv.org/abs/2512.06328v1) | AAAI 2026 | Text or image → parametric CAD code | Fine-tunes a vision-language model, then applies reinforcement learning guided by parameterized code, progressing from simple to complex primitives. | [Paper](https://arxiv.org/abs/2512.06328) |
 | **Text-to-CadQuery** | [2025-05](https://arxiv.org/abs/2505.06507v1) | arXiv 2025 | Part description → CadQuery Python | Fine-tunes language models to turn a specification into an editable parametric solid. | [Paper](https://arxiv.org/abs/2505.06507) · [Code](https://github.com/Text-to-CadQuery/Text-to-CadQuery) |
@@ -186,6 +190,8 @@
 
 | Method | Release date | Publication | Input → program | Highlight | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **StruC** | [2026-12](https://arxiv.org/abs/2612.15910v1) | arXiv 2026 | Raster image → structured SVG code | Models contour occupancy, paint assignments, and drawing order via latent flow to assemble editable SVGs with open strokes, closed shapes, and compound fills. | [Paper](https://arxiv.org/abs/2612.15910) · [Project](https://mingrui-zhao.github.io/StruC/) |
+| **VidCADeau** | [2026-12](https://arxiv.org/abs/2612.10776v1) | arXiv 2026 | Multi-view video → CadQuery Python | Infers viewpoint-supported modeling operations under human-derived camera motion and evaluates reconstructed solids in their original coordinate frame. | [Paper](https://arxiv.org/abs/2612.10776) |
 | **CodingDINO** | [2026-11](https://arxiv.org/abs/2611.40817v1) | arXiv 2026 | Image or video → Blender, Three.js, or 2D graphics code | Uses multi-turn reinforcement learning to write, render, and revise programs. Rewards combine execution validity with DINO-feature and relative-depth similarity to the target. | [Paper](https://arxiv.org/abs/2611.40817) · [Code](https://github.com/Skywalker-yqz/CodingDINO) · [Weights](https://huggingface.co/Skywalker0410/CodingDINO) · [Project](https://skywalker-yqz.github.io/CodingDINO/) |
 | **Composable CAD** | [2026-10](https://arxiv.org/abs/2611.01165v1) | arXiv 2026 | Design sketch → interchangeable component programs | Derives attachment interfaces from a coarse model. Separately generated versions of a component can then fit the same neighboring parts. | [Paper](https://arxiv.org/abs/2611.01165) |
 | **DIP-CAD** | [2026-09](https://arxiv.org/abs/2609.22688v1) | arXiv 2026 | Part image → constrained CAD history | Binds features to specific faces and edges and records sketch constraints so later dimension changes propagate to dependent features. | [Paper](https://arxiv.org/abs/2609.22688) |
@@ -206,6 +212,7 @@
 
 | Method | Release date | Publication | Input → program | Highlight | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **Qwen-SVG** | [2026-12](https://arxiv.org/abs/2612.15631v1) | arXiv 2026 | Multimodal prompts → SVG, animation, and audio code | Unifies static vector graphics, keyframed vector animation, multilingual typography, and quantized MDCT audio synthesis within a pure executable code representation. | [Paper](https://arxiv.org/abs/2612.15631) · [Code](https://github.com/QwenLM/Qwen-SVG) |
 | **GeoFusion-CAD** | [2026-03](https://arxiv.org/abs/2603.21978v1) | CVPR 2026 Findings | Hierarchical CAD trees → sketch-and-extrude sequence | Encodes parametric CAD programs as hierarchical trees in a state-space diffusion model to scale generation across long command sequences. | [Paper](https://arxiv.org/abs/2603.21978) |
 | **Reason-SVG** | [2025-05](https://arxiv.org/abs/2505.24499v1) | CVPR 2026 Findings | Text → SVG code | Pairs design rationales with SVG code using supervised fine-tuning and GRPO reinforcement learning over structural, semantic, and visual rewards. | [Paper](https://arxiv.org/abs/2505.24499) |
 | **ShapeLib** | [2025-02](https://arxiv.org/abs/2502.08884v1) | ACM TOG 2026 | Design descriptions and seed shapes → function library | Proposes and verifies reusable shape functions and learns to fit them to new shapes. | [Paper](https://arxiv.org/abs/2502.08884) · [Code](https://github.com/rkjones4/ShapeLib) |
@@ -263,6 +270,7 @@
 | --- | --- | --- | --- | --- | --- |
 | **3DCodeVerse** | [2026-10](https://arxiv.org/abs/2610.22341v1) | arXiv 2026 | Blender, CAD, and web graphics | Runs the generated program, measures the resulting asset, and inspects renders to identify which part of the program to revise. | [Paper](https://arxiv.org/abs/2610.22341) · [Code](https://github.com/gaoypeng/3dcodeverse) |
 | **MARC** | [2026-10](https://arxiv.org/abs/2610.33060v1) | arXiv 2026 | Kinematic graph and numerical motion solver | Executes a mechanism along a prescribed motion path, traces failed configurations to specific connections, and retests the repaired program. | [Paper](https://arxiv.org/abs/2610.33060) · [Project](https://demianmusk.github.io/MARC-Home/) |
+| **DressAgent** | [2026-10](https://arxiv.org/abs/2610.15582v1) | arXiv 2026 | 2D sewing patterns and cloth simulation | Reconstructs multi-layer simulation-ready 3D garments and textures from a single photograph by using visual agents to author and refine editable 2D sewing patterns. | [Paper](https://arxiv.org/abs/2610.15582) · [Project](https://nxjiang-jnx.github.io/dress-agent/) |
 | **aDSL** | [2026-08](https://arxiv.org/abs/2608.17975v1) | arXiv 2026 | Assembly DSL | Plans and generates shapes with relational placement operators. Execution feedback lets the agent repair violated constraints. | [Paper](https://arxiv.org/abs/2608.17975) · [Code](https://github.com/sig-pku/aDSL) |
 | **Procedura** | [2026-08](https://arxiv.org/abs/2608.26238v1) | arXiv 2026 | Parametric assembly programs | Builds named parts joined by typed mates. It checks compilation and connectivity before using rendered views to refine individual parts. | [Paper](https://arxiv.org/abs/2608.26238) · [Code](https://github.com/SpatiaOS/Procedura) · [Project](https://spatiaos.github.io/projects/procedura/) |
 | **ArtiCAD** | [2026-04](https://arxiv.org/abs/2604.10992v1) | arXiv 2026 | Parametric CAD assembly | Defines attachment points and joint parameters before generating individual parts. Agents can then revise a faulty component while preserving its assembly interface. | [Paper](https://arxiv.org/abs/2604.10992) |
@@ -278,8 +286,10 @@
 
 | System | Release date | Publication | Runtime | How it builds or edits 3D content | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **Building New York City with Agents** | [2026-12](https://arxiv.org/abs/2612.07444v1) | arXiv 2026 | Hierarchical building SDK | Reconstructs mapped urban buildings as articulated 3D digital twins with operable doors, windows, and interior floors, distilling strong runs into reusable tested skill functions. | [Paper](https://arxiv.org/abs/2612.07444) · [Project](https://kyleleey.github.io/city_agent_web/) |
 | **WorldEdge** | [2026-11](https://arxiv.org/abs/2611.38361v1) | arXiv 2026 | MuJoCo (MJCF) | Uses structured scene plans and geometric verification to add task-conditioned rooms and articulated objects, preserving existing geometry, object identities, and interaction states. | [Paper](https://arxiv.org/abs/2611.38361) |
 | **Visual-to-Executable Procedural Reconstruction of Buildings** | [2026-11](https://arxiv.org/abs/2611.03143v1) | arXiv 2026 | Facade grammar and building mass model | Recovers splits and repetitions in the visible facade from a photograph, then attaches the facade program to a simple 3D building volume. | [Paper](https://arxiv.org/abs/2611.03143) |
+| **Adversarial Procedural Modeling** | [2026-11](https://arxiv.org/abs/2611.40922v1) | arXiv 2026 | Probabilistic procedural programs | Pairs generator and discriminator coding agents to write and revise a reusable probabilistic program that samples complete datasets of multi-story building interiors. | [Paper](https://arxiv.org/abs/2611.40922) · [Project](https://olddelorean.github.io/APM/) |
 | **HARMONY** | [2026-09](https://arxiv.org/abs/2609.26793v1) | arXiv 2026 | Blender | Reconstructs a single image as a compositional 3D scene. A VLM agent reasons hierarchically about placement (walls, then wall-mounted objects, then freestanding furniture), and silhouette and point-cloud refinement align the result with the image. Also releases the 300-scene HARMONY300 benchmark. | [Paper](https://arxiv.org/abs/2609.26793) · [Project](https://cwchenwang.github.io/harmony) · [Code](https://github.com/ShufanSun/harmony-release) · [Dataset](https://huggingface.co/datasets/ShufanSun/harmony) |
 | **BIMScript** | [2026-08](https://arxiv.org/abs/2608.21447v1) | ECCV TwinWorld Workshop 2026 | Parametric building commands | Reconstructs building elements from synthetic scans and assigns material and condition attributes to each element for use in a building information model. | [Paper](https://arxiv.org/abs/2608.21447) · [Project](https://bimscriptworld.github.io/BIMScript/) |
 | **SimWorlds** | [2026-07](https://arxiv.org/abs/2607.01766v1) | arXiv 2026 | Blender | Coordinates layout, physics solvers, and timing to build dynamic scenes from text. The reviewer inspects simulation state to diagnose motion failures. | [Paper](https://arxiv.org/abs/2607.01766) · [Project](https://dynsimworlds.github.io/) |
@@ -328,6 +338,7 @@ These systems use code to maintain world state or control interactions in 3D env
 
 | System | Release date | Publication | Runtime | Role of generated code | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **Seoul World Model 2** | [2026-12](https://arxiv.org/abs/2612.05086v1) | arXiv 2026 | GIS-grounded urban planning and dual-altitude video | Plans scenario consequences over real city geography and coordinates street-to-aerial camera controls for synchronized multi-altitude urban simulation. | [Paper](https://arxiv.org/abs/2612.05086) · [Project](https://seoul-world-model-2.github.io/) |
 | **Code World Model 2.0** | [2026-11](https://arxiv.org/abs/2611.22925v1) | arXiv 2026 | Structural proxies and video renderer | Uses a proxy scene, an appearance reference, and text to control a streaming renderer. The proxy can specify coarse layout or detailed articulated geometry. | [Paper](https://arxiv.org/abs/2611.22925) · [Project](https://www.inclusion-ai.org/CodeWorldModel/) |
 | **Eidetic Code World Model** | [2026-11](https://arxiv.org/abs/2611.28878v1) | arXiv 2026 | Executable geometry and 3D Gaussian appearance memory | Stores newly generated appearance in the same coordinate frame as the scene program. On revisiting a location, the renderer can recover details from the earlier visit. | [Paper](https://arxiv.org/abs/2611.28878) · [Project](https://gabrielinger.github.io/Eidetic-Code-World-Model/) |
 | **AW-0 (Agentic World Action Models)** | [2026-10](https://arxiv.org/abs/2610.30136v1) | arXiv 2026 | Python skill APIs / RoboTwin 2.0 | Jointly predicts reusable Python skill programs, future video, and robot actions. Hybrid execution runs validated programs through perception and control APIs, falling back to predicted action chunks. | [Paper](https://arxiv.org/abs/2610.30136) · [Project](https://agentic-wam.github.io/) · [Code](https://github.com/ZhuoyangLiu2005/agentic-wam) · [Weights](https://huggingface.co/miniFranka/agentic-wam-pretrain-yamego3k-soup-e1) |
@@ -341,6 +352,8 @@ These systems use code to maintain world state or control interactions in 3D env
 
 | System | Release date | Publication | Runtime | What the code does | Resources |
 | --- | --- | --- | --- | --- | --- |
+| **Program2Video** | [2026-12](https://arxiv.org/abs/2612.13678v1) | arXiv 2026 | Visual-program DSL and video renderer | Compiles spatial layout, motion, and timing into compact visual programs whose deterministic control renders condition a video diffusion model. | [Paper](https://arxiv.org/abs/2612.13678) · [Project](https://program2video.github.io/) |
+| **CodeV** | [2026-12](https://arxiv.org/abs/2612.07890v1) | arXiv 2026 | 3D/4D clay proxies and video renderer | Uses hierarchical coding agents to author and execution-verify spatiotemporal proxy programs that guide fine-grained compositional video generation. | [Paper](https://arxiv.org/abs/2612.07890) |
 | **SpriteStage** | [2026-10](https://arxiv.org/abs/2610.24869v1) | arXiv 2026 | Scene scripts and engine replay | Runs each scene from the preceding scene’s accepted checkpoint. Runtime feedback guides revisions before events and timing are replayed with production assets. | [Paper](https://arxiv.org/abs/2610.24869) |
 | **Agentic Real2Sim** | [2026-07](https://arxiv.org/abs/2607.19190v1) | arXiv 2026 | Physics simulation | Recovers geometry, physical parameters, and trajectories from a recorded interaction, then assembles them into a runnable episode for policy evaluation. | [Paper](https://arxiv.org/abs/2607.19190) · [Project](https://agentic-real2sim.github.io) |
 | **ChronoAgentic** | [2026-05](https://arxiv.org/abs/2605.14398v1) | arXiv 2026 | PyChrono | Turns a scene plan into a simulation script and repairs it using both the rendered rollout and numerical checks on the simulated trajectories. | [Paper](https://arxiv.org/abs/2605.14398) · [Project](https://uwsbel.github.io/chrono-agentic-website/) |
@@ -407,7 +420,7 @@ This collection is available under the [MIT License](LICENSE). Linked papers, da
 
 ## 🔖 Citation
 
-[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://arxiv.org/abs/2612.17181)
+[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://arxiv.org/abs/2612.17181) · [**PDF (v2)**](paper/3D-Coding-Survey.pdf)
 
 ```bibtex
 @misc{he20263dcodingfoundationsrepresentations,
@@ -417,7 +430,8 @@ This collection is available under the [MIT License](LICENSE). Linked papers, da
           Song Wang and Yanjun Zhao and Yuanhao Su and Xiao Cui and Jie Huang and
           Zhe Cao and Dubing Chen and Sibo Wang and Shuangkang Fang and
           Guanting Dong and Guanyu Jiang and Rui Huang and Yiwu Zhong and
-          Xiaoguang Han and Chenfanfu Jiang and Houqiang Li and Ping Luo and
+          Yanye Lu and Xiaoguang Han and Chenfanfu Jiang and Hao Zhang and
+          Peter Wonka and Yizhou Yu and Houqiang Li and Ping Luo and
           Marc Pollefeys and Luc Van Gool},
   year={2026},
   eprint={2612.17181},
