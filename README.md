@@ -11,7 +11,7 @@
 
 ## 📰 News
 
-- **Dec 14, 2026** · Updated the survey manuscript to **v2** ([PDF](paper/3D-Coding-Survey.pdf), 115 pages, 620 cited references), expanding coverage of code-to-video synthesis, procedural authoring platforms, and counterfactual deformable-physics evaluation.
+- **Dec 14, 2026** · Updated the [survey manuscript](paper/3D-Coding-Survey.pdf) to **v2**.
 - **Dec 11, 2026** · Our survey ranked [**#1** on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-11).
 - **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
 
