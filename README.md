@@ -5,14 +5,12 @@
 <p align="center">
   <a href="https://arxiv.org/abs/2612.17181"><img src="assets/nav-paper.svg" alt="Paper (arXiv)" height="34"></a>
   <a href="https://halley-lab.github.io/3d-coding/"><img src="assets/nav-project-page.svg" alt="Project Page" height="34"></a>
-  <a href="https://huggingface.co/papers/2612.17181"><img src="assets/nav-hugging-face.svg" alt="Hugging Face" height="34"></a>
   <a href="#citation"><img src="assets/nav-citation.svg" alt="Cite (BibTeX)" height="34"></a>
 </p>
 
 ## 📰 News
 
 - **Dec 14, 2026** · Updated the [survey manuscript](paper/3D-Coding-Survey.pdf) to **v2**.
-- **Dec 11, 2026** · Our survey ranked [**#1** on Hugging Face Daily Papers](https://huggingface.co/papers/date/2026-12-11).
 - **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
 
 <details open>
