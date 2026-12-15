@@ -10,7 +10,7 @@
 
 ## 📰 News
 
-- **Dec 14, 2026** · Updated the [survey manuscript](paper/3D-Coding-Survey.pdf) to **v2**.
+- **Dec 14, 2026** · Updated the [survey on arXiv](https://arxiv.org/abs/2612.17181) to **v2**.
 - **Dec 10, 2026** · We released our [survey on arXiv](https://arxiv.org/abs/2612.17181) and a [catalog](https://halley-lab.github.io/3d-coding/#explorer) of **71 benchmarks** and **50 datasets**.
 
 <details open>
@@ -418,7 +418,7 @@ This collection is available under the [MIT License](LICENSE). Linked papers, da
 
 ## 🔖 Citation
 
-[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://arxiv.org/abs/2612.17181) · [**PDF (v2)**](paper/3D-Coding-Survey.pdf)
+[**3D Coding: Foundations, Representations, Methods, Benchmarks, and Applications**](https://arxiv.org/abs/2612.17181)
 
 ```bibtex
 @misc{he20263dcodingfoundationsrepresentations,
